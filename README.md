@@ -1,12 +1,12 @@
 # Simulateur de rallye
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
 Ancien nom : Rally Masters (les clés de sauvegarde gardent l'ancien nom).
 
 Jeu de rallye 3D en **Three.js r186** (import map, aucun `node_modules`, aucun build). **Aucun asset externe** : modèles, textures, sons et voix sont générés par le code (primitives, `CanvasTexture`, Web Audio, Web Speech).
 
-Lancer : servir le dossier `public/web/` (`npx --yes http-server . -p 5180 -c-1 -o`) puis ouvrir `loisirs/simulateur-rallye/index.html`.
+Lancer : servir le dossier `public/web/` (`python -m http.server 8000`) puis ouvrir `loisirs/simulateur-rallye/index.html`.
 
 ## Contenu
 - **4 voitures** (traction compacte, 4x4 turbo, propulsion classique, groupe B) avec modèle 3D, intérieur à compteurs et comportement propres.
